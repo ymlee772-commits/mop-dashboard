@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 
 export default function MilwaukeeOperationsPlatform() {
   const [selectedMenu, setSelectedMenu] = useState('dashboard')
@@ -24,6 +24,7 @@ export default function MilwaukeeOperationsPlatform() {
 
   return (
     <div className="min-h-screen bg-black text-white flex">
+      {/* Sidebar */}
       <aside className="w-72 bg-zinc-950 border-r border-red-900 p-6 hidden lg:flex flex-col">
         <div className="mb-10">
           <h1 className="text-3xl font-black text-red-600 tracking-wider">
@@ -58,7 +59,9 @@ export default function MilwaukeeOperationsPlatform() {
         </div>
       </aside>
 
-      <main className="flex-1 p-6 overflow-auto">
+      {/* Main */}
+      <main className="flex-1 p-6">
+        {/* Header */}
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 mb-8">
           <div>
             <h2 className="text-3xl font-bold">
@@ -81,8 +84,9 @@ export default function MilwaukeeOperationsPlatform() {
           </div>
         </div>
 
+        {/* KPI */}
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 mb-8">
-          <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-lg hover:border-red-700 transition">
+          <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
             <p className="text-gray-400 text-sm">
               등록 기술노트
             </p>
@@ -92,7 +96,7 @@ export default function MilwaukeeOperationsPlatform() {
             </h2>
           </div>
 
-          <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-lg hover:border-yellow-500 transition">
+          <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
             <p className="text-gray-400 text-sm">
               교육자료
             </p>
@@ -102,7 +106,7 @@ export default function MilwaukeeOperationsPlatform() {
             </h2>
           </div>
 
-          <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-lg hover:border-green-500 transition">
+          <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
             <p className="text-gray-400 text-sm">
               응대 매뉴얼
             </p>
@@ -112,7 +116,7 @@ export default function MilwaukeeOperationsPlatform() {
             </h2>
           </div>
 
-          <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-lg hover:border-blue-500 transition">
+          <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
             <p className="text-gray-400 text-sm">
               오늘 업데이트
             </p>
@@ -123,22 +127,26 @@ export default function MilwaukeeOperationsPlatform() {
           </div>
         </div>
 
+        {/* Main Grid */}
         <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
+          {/* Left */}
           <div className="xl:col-span-2 space-y-6">
-            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-lg">
+            {/* Search */}
+            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
               <div className="flex flex-col lg:flex-row gap-4">
                 <input
                   placeholder="기술노트 / 응대매뉴얼 검색"
                   className="flex-1 bg-black border border-zinc-700 rounded-xl px-4 py-3 outline-none focus:border-red-600"
                 />
 
-                <button className="bg-red-700 hover:bg-red-600 px-5 py-3 rounded-xl font-semibold transition">
+                <button className="bg-red-700 hover:bg-red-600 px-5 py-3 rounded-xl font-semibold">
                   검색
                 </button>
               </div>
             </div>
 
-            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-lg">
+            {/* Response Manual */}
+            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
               <div className="flex items-center justify-between mb-5">
                 <div>
                   <h3 className="text-xl font-bold text-red-500">
@@ -150,7 +158,7 @@ export default function MilwaukeeOperationsPlatform() {
                   </p>
                 </div>
 
-                <button className="text-sm text-gray-400 hover:text-white transition">
+                <button className="text-sm text-gray-400 hover:text-white">
                   전체보기
                 </button>
               </div>
@@ -186,19 +194,22 @@ export default function MilwaukeeOperationsPlatform() {
               </div>
             </div>
 
-            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-lg">
+            {/* Structure */}
+            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
               <h3 className="text-xl font-bold text-red-500 mb-4">
                 구조도 및 자리번호
               </h3>
 
-              <div className="bg-black border border-zinc-800 rounded-xl p-10 text-center text-gray-500">
+              <div className="bg-black border border-zinc-800 rounded-xl p-6 text-center text-gray-500">
                 구조도 이미지 및 자리번호 연동 영역
               </div>
             </div>
           </div>
 
+          {/* Right */}
           <div className="space-y-6">
-            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-lg">
+            {/* Notice */}
+            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
               <h3 className="text-xl font-bold text-red-500 mb-4">
                 공지사항
               </h3>
@@ -221,7 +232,8 @@ export default function MilwaukeeOperationsPlatform() {
               </div>
             </div>
 
-            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-lg">
+            {/* Recent Updates */}
+            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
               <h3 className="text-xl font-bold text-red-500 mb-4">
                 최근 업데이트
               </h3>
@@ -249,7 +261,8 @@ export default function MilwaukeeOperationsPlatform() {
               </div>
             </div>
 
-            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 shadow-lg">
+            {/* Memo */}
+            <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
               <h3 className="text-xl font-bold text-red-500 mb-4">
                 운영 메모
               </h3>
